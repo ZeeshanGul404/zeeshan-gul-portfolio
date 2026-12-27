@@ -2,7 +2,7 @@
 
 Personal portfolio of **Zeeshan Gul**, frontend developer from Pakistan working with React, Next.js and TypeScript, and exploring cybersecurity & AI.
 
-**Live demo:** TODO: add Vercel URL after deploying.
+**Live demo:**  https://zeeshan-gul-portfolio.vercel.app
 
 ## What's inside
 

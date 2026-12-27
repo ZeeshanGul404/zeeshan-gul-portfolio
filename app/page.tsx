@@ -12,8 +12,8 @@ const navLinks = [
 ];
 
 const stats = [
-  { value: "4", label: "Live projects" },
-  { value: "3", label: "Next.js apps" },
+  { value: "5", label: "Live projects" },
+  { value: "4", label: "Next.js apps" },
   { value: "225+", label: "GitHub contributions" },
 ];
 
@@ -34,7 +34,7 @@ const skillGroups: { title: string; blurb: string; skills: string[] }[] = [
   {
     title: "Backend & Tools",
     blurb: "Data, deploys and the workflow behind the UI.",
-    skills: ["Supabase", "REST APIs", "Git & GitHub", "Vercel", "Linux"],
+    skills: ["Supabase", "Neon / PostgreSQL", "REST APIs", "Git & GitHub", "Vercel", "Linux"],
   },
   {
     title: "Exploring",
@@ -54,6 +54,17 @@ const projects = [
     repo: "https://github.com/ZeeshanGul404/shop-inventory-billing-system",
     accent: "from-emerald-400/25 via-teal-400/10 to-transparent",
     glyph: "▦",
+  },
+  {
+    name: "Attendance Dashboard",
+    tagline: "Daily attendance with a Neon Postgres database",
+    description:
+      "Mark daily attendance (Present, Absent, Late, Leave), manage student records, see monthly reports with CSV export, and catch low-attendance students below 75% — saved in a live Neon PostgreSQL database, with Asia/Karachi dates handled correctly.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Neon", "PostgreSQL"],
+    live: "https://attendance-dashboard-livid.vercel.app",
+    repo: "https://github.com/ZeeshanGul404/attendance-dashboard",
+    accent: "from-cyan-400/25 via-emerald-400/10 to-transparent",
+    glyph: "✓",
   },
   {
     name: "RateCheck PK",
@@ -241,9 +252,10 @@ export default function Home() {
               className="reveal mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg"
               style={{ "--reveal-delay": "240ms" } as React.CSSProperties}
             >
-              I build and ship real web apps — not just practice projects. Four of
-              them are finished and live right now: a shop billing system, a PKR
-              rates tracker, and two cybersecurity tools. Clean code, public on
+              I build and ship real web apps — not just practice projects. Five of
+              them are finished and live right now: a shop billing system, an
+              attendance dashboard, a PKR rates tracker, and two cybersecurity
+              tools. Clean code, public on
               GitHub, tested on the live version.
             </p>
 
@@ -304,7 +316,8 @@ export default function Home() {
                   <strong className="font-semibold text-white">
                     React, Next.js, TypeScript and Tailwind CSS
                   </strong>
-                  , with Supabase when a project needs a real database. I care
+                  , with Supabase and Neon PostgreSQL when a project needs a
+                  real database. I care
                   about clean code, clear layouts, and understanding the{" "}
                   <em>why</em> behind how the web works, not just the <em>how</em>.
                 </p>

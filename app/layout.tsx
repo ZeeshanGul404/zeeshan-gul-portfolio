@@ -4,7 +4,7 @@ import "./globals.css";
 
 const title = "Zeeshan Gul | Frontend Developer";
 const description =
-  "Frontend developer from Pakistan building and shipping real web apps with React, Next.js and TypeScript — exploring cybersecurity and AI. Four finished, live projects: Shop Inventory & Billing System, RateCheck PK, WebSec Checker and PhishGuard.";
+  "Frontend developer from Pakistan building and shipping real web apps with React, Next.js and TypeScript, exploring cybersecurity and AI. Seven finished, live projects including Shop Inventory & Billing System, StudyBuddy PK, GitHub Profile Analyzer, RateCheck PK, WebSec Checker and PhishGuard.";
 
 export const metadata: Metadata = {
   title,

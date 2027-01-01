@@ -12,8 +12,8 @@ const navLinks = [
 ];
 
 const stats = [
-  { value: "5", label: "Live projects" },
-  { value: "4", label: "Next.js apps" },
+  { value: "7", label: "Live projects" },
+  { value: "5", label: "Next.js apps" },
   { value: "225+", label: "GitHub contributions" },
 ];
 
@@ -48,7 +48,7 @@ const projects = [
     name: "Shop Inventory & Billing System",
     tagline: "A real business system for small Pakistani shops",
     description:
-      "Stock management, billing with printable receipts, udhaar khata (customer credit), sales history and reports — with Admin and Cashier roles, connected to a live Supabase database and tested end to end.",
+      "Stock management, billing with printable receipts, udhaar khata (customer credit), sales history and reports: with Admin and Cashier roles, connected to a live Supabase database and tested end to end.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
     live: "https://shop-inventory-billing-system.vercel.app",
     repo: "https://github.com/ZeeshanGul404/shop-inventory-billing-system",
@@ -59,7 +59,7 @@ const projects = [
     name: "Attendance Dashboard",
     tagline: "Daily attendance with a Neon Postgres database",
     description:
-      "Mark daily attendance (Present, Absent, Late, Leave), manage student records, see monthly reports with CSV export, and catch low-attendance students below 75% — saved in a live Neon PostgreSQL database, with Asia/Karachi dates handled correctly.",
+      "Mark daily attendance (Present, Absent, Late, Leave), manage student records, see monthly reports with CSV export, and catch low-attendance students below 75%: saved in a live Neon PostgreSQL database, with Asia/Karachi dates handled correctly.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Neon", "PostgreSQL"],
     live: "https://attendance-dashboard-livid.vercel.app",
     repo: "https://github.com/ZeeshanGul404/attendance-dashboard",
@@ -70,7 +70,7 @@ const projects = [
     name: "RateCheck PK",
     tagline: "Live USD, crypto & gold rates in PKR",
     description:
-      "A currency converter with live rate cards, 7/30-day charts and price alerts — including gold per tola, the way Pakistan actually checks it. Rates are fetched and cached server-side, so visitors never hit API limits.",
+      "A currency converter with live rate cards, 7/30-day charts and price alerts: including gold per tola, the way Pakistan actually checks it. Rates are fetched and cached server-side, so visitors never hit API limits.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "REST APIs"],
     live: "https://ratecheck-pk-smoky.vercel.app",
     repo: "https://github.com/ZeeshanGul404/ratecheck-pk",
@@ -92,21 +92,50 @@ const projects = [
     name: "PhishGuard",
     tagline: "Phishing link checker + awareness quiz",
     description:
-      "Paste a suspicious link and get a risk score with the red flags explained — brand impersonation, fake domains, bait words — without ever visiting the link. Includes a five-question awareness quiz.",
+      "Paste a suspicious link and get a risk score with the red flags explained: brand impersonation, fake domains, bait words: without ever visiting the link. Includes a five-question awareness quiz.",
     tech: ["JavaScript", "HTML", "CSS", "Security Awareness"],
     live: "https://zeeshangul404.github.io/phishing-link-checker/",
     repo: "https://github.com/ZeeshanGul404/phishing-link-checker",
     accent: "from-teal-400/25 via-emerald-400/10 to-transparent",
     glyph: "◎",
   },
+  {
+    name: "StudyBuddy PK",
+    tagline: "Notes to summary, flashcards and MCQ quiz",
+    description:
+      "Paste chapter notes and get a summary, key points, flashcards and an MCQ quiz, with an English/Urdu toggle and an exam countdown with a revision plan. Built for Cosmo Hacks 2026 and submitted on Devpost.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Hackathon"],
+    live: "https://studybuddy-pk.vercel.app",
+    repo: "https://github.com/ZeeshanGul404/studybuddy-pk",
+    accent: "from-amber-400/25 via-emerald-400/10 to-transparent",
+    glyph: "✎",
+  },
+  {
+    name: "GitHub Profile Analyzer",
+    tagline: "Any GitHub profile, in a clean dashboard",
+    description:
+      "Search any GitHub username and see profile stats, top languages with percentage bars and top repositories by stars, powered by the GitHub REST API with friendly rate-limit handling.",
+    tech: ["HTML", "CSS", "JavaScript", "GitHub REST API"],
+    live: "https://zeeshangul404.github.io/github-profile-analyzer/",
+    repo: "https://github.com/ZeeshanGul404/github-profile-analyzer",
+    accent: "from-sky-400/25 via-cyan-400/10 to-transparent",
+    glyph: "◎",
+  },
 ];
 
+
 const education = [
+  {
+    title: "Intermediate, Computer Science",
+    detail: "Gulshan College",
+    status: "Completed",
+    note: "Completed Intermediate in Computer Science at Gulshan College.",
+  },
   {
     title: "Saylani Mass IT Training",
     detail: "Web Development Course",
     status: "Ongoing",
-    note: "Front-end fundamentals — HTML, CSS, JavaScript — and building real projects as part of a structured, hands-on curriculum.",
+    note: "Front-end fundamentals: HTML, CSS, JavaScript: and building real projects as part of a structured, hands-on curriculum.",
   },
   {
     title: "Matriculation",
@@ -136,7 +165,7 @@ function SectionHeading({
   return (
     <div className="reveal mb-10 sm:mb-14">
       <p className="font-mono text-xs tracking-[0.28em] text-emerald-300/90 uppercase">
-        {index} — {eyebrow}
+        {index}: {eyebrow}
       </p>
       <h2 id={id} className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
         {title}
@@ -168,7 +197,7 @@ export default function Home() {
           aria-label="Main"
           className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8"
         >
-          <a href="#top" className="flex items-center gap-3" aria-label="Zeeshan Gul — home">
+          <a href="#top" className="flex items-center gap-3" aria-label="Zeeshan Gul: home">
             <span
               aria-hidden="true"
               className="grid h-9 w-9 place-items-center rounded-xl border border-emerald-400/40 bg-emerald-400/10 font-mono text-base font-bold text-emerald-300"
@@ -252,10 +281,10 @@ export default function Home() {
               className="reveal mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg"
               style={{ "--reveal-delay": "240ms" } as React.CSSProperties}
             >
-              I build and ship real web apps — not just practice projects. Five of
+              I build and ship real web apps, not just practice projects. Seven of
               them are finished and live right now: a shop billing system, an
-              attendance dashboard, a PKR rates tracker, and two cybersecurity
-              tools. Clean code, public on
+              attendance dashboard, a PKR rates tracker, a study tool, a GitHub
+              profile analyzer, and two cybersecurity tools. Clean code, public on
               GitHub, tested on the live version.
             </p>
 
@@ -311,7 +340,7 @@ export default function Home() {
               <div className="reveal space-y-5 text-base leading-relaxed text-slate-300 sm:text-lg">
                 <p>
                   I&apos;m a frontend developer from Pakistan who enjoys turning
-                  ideas into working interfaces — and then actually shipping them.
+                  ideas into working interfaces: and then actually shipping them.
                   My main stack is{" "}
                   <strong className="font-semibold text-white">
                     React, Next.js, TypeScript and Tailwind CSS
@@ -328,7 +357,7 @@ export default function Home() {
                   </strong>
                   . That mix shows in my work: PhishGuard helps people spot
                   phishing links, and WebSec Checker grades a website&apos;s
-                  security headers. I build in public on GitHub — every project
+                  security headers. I build in public on GitHub: every project
                   below is live, so you can click and try it yourself.
                 </p>
               </div>
@@ -343,16 +372,16 @@ export default function Home() {
                 <ul className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate-300">
                   <li className="flex gap-3">
                     <span aria-hidden="true" className="mt-0.5 text-emerald-400">▸</span>
-                    Based in Pakistan, building for real local problems — shops,
+                    Based in Pakistan, building for real local problems: shops,
                     PKR rates, udhaar khata.
                   </li>
                   <li className="flex gap-3">
                     <span aria-hidden="true" className="mt-0.5 text-emerald-400">▸</span>
-                    4 finished projects, all live and pinned on GitHub.
+                    7 finished projects, all live on GitHub.
                   </li>
                   <li className="flex gap-3">
                     <span aria-hidden="true" className="mt-0.5 text-emerald-400">▸</span>
-                    Web development + cybersecurity + AI — one direction, three
+                    Web development + cybersecurity + AI: one direction, three
                     strengths.
                   </li>
                   <li className="flex gap-3">
@@ -556,7 +585,7 @@ export default function Home() {
               />
               <div className="relative">
                 <p className="font-mono text-xs tracking-[0.28em] text-emerald-300 uppercase">
-                  05 — Contact
+                  05: Contact
                 </p>
                 <h2
                   id="contact-heading"
@@ -566,7 +595,7 @@ export default function Home() {
                 </h2>
                 <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-300">
                   I&apos;m always interested in web development work and learning
-                  opportunities. The fastest way to reach me is email — or see
+                  opportunities. The fastest way to reach me is email: or see
                   everything I&apos;m building on GitHub.
                 </p>
                 <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
